@@ -2,7 +2,8 @@
 Решения находятся в папке src, задачи сопровождены readme с условиями.
 Для задачи №6 добавлена видео-демонстрация, документацию можно посмотреть онлайн.
 
-Quizful.com  
+Quizful.com
+  
 
 Main method, primitive types
 Operators
