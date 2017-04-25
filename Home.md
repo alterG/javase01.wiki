@@ -1,13 +1,10 @@
-**#Homework for EPAM java course**
-Решения находятся в папке src, задачи сопровождены readme с условиями.
-Для задачи №6 добавлена видео-демонстрация, документацию можно посмотреть онлайн.
-
-Quizful.com
-  
-
-Main method, primitive types
-Operators
-If, else, switch and loops
-Arrays
-Keywords, OOP
-Input, Output, Collections
+#**Homework for EPAM java course**  
+Решения находятся в папке `src/`, задачи сопровождены readme с условиями.  
+Для [задачи №6](github.com/alterG/javase01/tree/master/src/t06) добавлена видео-демонстрация, документацию можно посмотреть онлайн.   
+> Quizful.com  
+* Main method, primitive types
+* Operators
+* If, else, switch and loops
+* Arrays
+* Keywords, OOP
+* Input, Output, Collections  
